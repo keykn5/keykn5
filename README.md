@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Jouglas 👋
 
-<!--
-**keykn5/keykn5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Front-end em formação no Programa Trilhas.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Minha trajetória é marcada pela vontade de aprender, crescer e buscar novas oportunidades. Tenho interesse em tecnologia, principalmente na área de desenvolvimento web e criação de sites. Meu objetivo é adquirir conhecimentos em front-end, desenvolver minhas habilidades e conquistar oportunidades no mercado de trabalho. Quero me tornar um profissional qualificado e construir um futuro de sucesso na área da tecnologia.
+
+## Tecnologias
+
+HTML, CSS, Git e GitHub
+
+## Projetos
+
+- [Meu portfólio](https://keykn5.github.io/portfolio/)
