@@ -13,4 +13,4 @@ HTML, CSS, Git e GitHub
 ## Projetos
 
 - [Meu portfólio](https://keykn5.github.io/portfolio/)
-- - [Formulário de Validação](https://adriellymaciel90-web.github.io/Formul-rio-de-Valida-o---Desafio-2/) | [Código](https://github.com/adriellymaciel90-web/Formul-rio-de-Valida-o---Desafio-2.git)
+- [Formulário de Validação](https://adriellymaciel90-web.github.io/Formul-rio-de-Valida-o---Desafio-2/) | [Código](https://github.com/adriellymaciel90-web/Formul-rio-de-Valida-o---Desafio-2.git)
